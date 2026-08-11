@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Details</h1>
+
+    <p><strong>Name:</strong> <span id="studentName"></span></p>
+
+    <p><strong>Register No:</strong> 111424104001</p>
+
+    <p><strong>Department:</strong> CSE</p>
+
+    <p><strong>Attendance:</strong> 95%</p>
+
+    <button onclick="window.location.href='dashboard.html'">
+        Back to Dashboard
+    </button>
+
+</div>
+
+<script>
+document.getElementById("studentName").innerHTML =
+localStorage.getItem("username");
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Attendance Report</h1>
+
+    <table border="1" width="100%">
+        <tr>
+            <th>Register No</th>
+            <th>Student Name</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>111424104001</td>
+            <td><span id="attendanceName"></span></td>
+            <td>Present</td>
+        </tr>
+
+        <tr>
+            <td>111424104002</td>
+            <td>David</td>
+            <td>Absent</td>
+        </tr>
+
+        <tr>
+            <td>111424104003</td>
+            <td>Elizabeth</td>
+            <td>Present</td>
+        </tr>
+    </table>
+
+    <br>
+    
+
+<br>
+
+    <p><strong>Total Students:</strong> 3</p>
+<p><strong>Present:</strong> 2</p>
+<p><strong>Absent:</strong> 1</p>
+<br>
+
+<button onclick="location.href='dashboard.html'">
+    Back to Dashboard
+</button>
+
+</div>
+</div>
+
+<script>
+document.getElementById("attendanceName").innerHTML =
+localStorage.getItem("username");
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<script src="script.js"></script>
+
+</body>
+</html>
